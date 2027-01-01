@@ -2,7 +2,7 @@
 
 A single-file, zero-dependency Kanban board inspired by Fizzy — built for one single user. 
 
-Co-developed with an AI. Alpha software. Needs testing. Use it directly online at [frizzante](frizzante)
+Co-developed with an AI. Alpha software. Needs testing. Use it directly online at [frizzante](https://rogerlarsson.github.io/frizzante)
 
 ![frizzante screenshot](screenshot.png)
 
