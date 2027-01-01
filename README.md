@@ -1,15 +1,10 @@
 # frizzante
 
-This is alpha software. Needs testing.
+A single-file, zero-dependency Kanban board inspired by Fizzy — built for one single user. 
 
-A calm, single-file, zero-dependency Kanban board inspired by Fizzy—built for one person. Use it directly online at [xyz](xyz)
+Co-developed with an AI. Alpha software. Needs testing. Use it directly online at [frizzante](frizzante)
 
-## Quick Start
-
-1. Download or copy `index.html`.
-2. Open it directly in any modern browser.
-
-No build step, server, or external dependencies required. Everything saves automatically to `localStorage` (`frizzante.board.v1`).
+![frizzante screenshot](screenshot.png)
 
 ## Features
 
